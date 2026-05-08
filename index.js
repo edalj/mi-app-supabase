@@ -17,3 +17,5 @@ async function obtenerEstudiantes() {
 
     console.log('Datos:', data);
 }
+
+obtenerEstudiantes();
